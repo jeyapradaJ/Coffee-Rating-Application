@@ -1,5 +1,5 @@
 
-const API_URL = "http://localhost:5000/api/coffees";
+const API_URL = "https://coffee-rating-application-bvly.onrender.com/api/coffees";
 
 const coffeeContainer = document.getElementById("coffeeContainer");
 const searchInput = document.getElementById("searchInput");
