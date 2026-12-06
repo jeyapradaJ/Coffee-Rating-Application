@@ -1,0 +1,178 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: #f8f3ed;
+    color: #38251b;
+}
+
+header {
+    background: #38251b;
+    color: white;
+    text-align: center;
+    padding: 30px 15px;
+}
+
+header h1 {
+    font-size: 36px;
+    margin-bottom: 8px;
+}
+
+header p {
+    color: #e6d5c5;
+}
+
+.hero {
+    text-align: center;
+    padding: 65px 20px;
+    background: linear-gradient(135deg, #6f4632, #bd8b62);
+    color: white;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 17px;
+}
+
+main {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 20px;
+}
+
+main > h2 {
+    margin-bottom: 20px;
+    font-size: 28px;
+}
+
+#searchInput {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #d5c1ad;
+    border-radius: 10px;
+    font-size: 16px;
+    margin-bottom: 30px;
+    outline: none;
+}
+
+#searchInput:focus {
+    border-color: #8b5e3c;
+}
+
+.coffee-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 24px;
+}
+
+.coffee-card {
+    background: white;
+    padding: 24px;
+    border-radius: 16px;
+    box-shadow: 0 5px 18px rgba(65, 40, 20, 0.09);
+    transition: transform 0.3s;
+}
+
+.coffee-card:hover {
+    transform: translateY(-5px);
+}
+
+.coffee-icon {
+    font-size: 45px;
+    margin-bottom: 12px;
+}
+
+.coffee-card h3 {
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+.coffee-card p {
+    margin: 9px 0;
+    color: #6b5a4e;
+}
+
+.rating {
+    color: #bd842c;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.vote-btn {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #70452f;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.vote-btn:hover {
+    background: #4b2d20;
+}
+
+.vote-btn:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+.leaderboard {
+    margin-top: 65px;
+}
+
+.leaderboard h2 {
+    margin-bottom: 20px;
+}
+
+.leaderboard-item {
+    background: white;
+    padding: 18px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+    box-shadow: 0 3px 10px rgba(65, 40, 20, 0.06);
+}
+
+footer {
+    background: #38251b;
+    color: white;
+    text-align: center;
+    padding: 22px;
+    margin-top: 50px;
+}
+
+@media (max-width: 600px) {
+    .hero h2 {
+        font-size: 27px;
+    }
+
+    header h1 {
+        font-size: 29px;
+    }
+
+    .leaderboard-item {
+        flex-direction: column;
+    }
+}
+.coffee-image {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    border-radius: 12px;
+    margin-bottom: 15px;
+}

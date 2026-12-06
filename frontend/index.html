@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BrewRate - Coffee Rating</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>☕ BrewRate</h1>
+        <p>Discover, Rate & Enjoy Your Perfect Coffee</p>
+    </header>
+
+    <section class="hero">
+        <h2>Find Your Perfect Brew</h2>
+        <p>Explore coffee blends and vote for your favourites.</p>
+    </section>
+
+    <main>
+        <h2>Explore Coffee Blends</h2>
+
+        <input
+            type="text"
+            id="searchInput"
+            placeholder="Search coffee..."
+        >
+
+        <div id="coffeeContainer" class="coffee-grid">
+            Loading coffees...
+        </div>
+
+        <section class="leaderboard">
+            <h2>🏆 Top Rated Coffees</h2>
+            <div id="leaderboard"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 BrewRate | Made with ☕</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
